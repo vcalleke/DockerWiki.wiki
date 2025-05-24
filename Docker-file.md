@@ -1,15 +1,15 @@
 ## Uitleg dockerfile
 Een docker file is een bestand dat instructies heeft voor het aanmaken van je docker image:
 ### From
-from zegt welke basis wordt gebruikt bv node.js
+From zegt welke basis wordt gebruikt bv node.js.
 ### workdir
-geeft aan waar wordt gewerkt
+Geeft aan waar wordt gewerkt.
 ### copy
-kopieert naar de container
+Kopieert naar de container.
 ### Run
-zorgt voor de dependencies
+Zorgt voor de dependencies.
 ### cmd 
-start het programma
+Start het programma.
 
 ![image](https://github.com/user-attachments/assets/a46092fa-b83f-4506-8158-662748decd37)
 

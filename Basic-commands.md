@@ -14,4 +14,17 @@ docker build maakt een docker image aan van jouw code
 docker run maakt een container aan en voert hetstartcommando uit
 (hieronder zie je dat de image runned na de command)
 ![image](https://github.com/user-attachments/assets/d693f858-34ec-4f5c-9402-8ccefc72ba1a)
+ 
+ 
+ 
+### 3. docker image 
+docker image toont al je images
+![image](https://github.com/user-attachments/assets/033ed690-691c-4b61-bece-4a1a43ffd68e)
 
+### 4. docker ps -a 
+docker ps -a toont een lijst van alle actieve images
+![image](https://github.com/user-attachments/assets/38b9b0d3-d7eb-4a29-9db7-c0f345746c38)
+
+###  5. docker stop (container id)
+docker stop laat de container stoppen met runnen
+![image](https://github.com/user-attachments/assets/c185f5f5-5bb4-4316-a1a4-f43a8b39affa)

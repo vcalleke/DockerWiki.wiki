@@ -1,5 +1,5 @@
 ## Uitleg dockerfile
-Een docker file is een bestand dat instructie heeft voor het aanmaken van je docker image bv.
+Een docker file is een bestand dat instructies heeft voor het aanmaken van je docker image:
 ### From
 from zegt welke basis wordt gebruikt bv node.js
 ### workdir

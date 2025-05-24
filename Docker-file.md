@@ -10,5 +10,6 @@ kopieert naar de container
 zorgt voor de dependencies
 ### cmd 
 start het programma
+
 ![image](https://github.com/user-attachments/assets/a46092fa-b83f-4506-8158-662748decd37)
 

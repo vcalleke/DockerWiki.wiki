@@ -8,6 +8,7 @@ geeft aan waar wordt gewerkt
 kopieert naar de container
 ### Run
 zorgt voor de dependencies
-### cmd start het programma
+### cmd 
+start het programma
 ![image](https://github.com/user-attachments/assets/a46092fa-b83f-4506-8158-662748decd37)
 

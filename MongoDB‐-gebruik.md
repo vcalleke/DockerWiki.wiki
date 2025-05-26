@@ -15,7 +15,7 @@ Voeg een item toe aan de database.
 Bekijk je database.                                                                                                            
 ![Schermafbeelding 2025-05-26 140600](https://github.com/user-attachments/assets/4006bcbd-1bd2-474a-8861-10923d8da260)
 # Beheer
-Hier zijn wat command voor het beheer.
--show dbs: toont je huide databases
--use: verwisselen van database.
--drop: verwijderen van een database.
+Hier zijn wat commands voor het beheer.                                                                     
+-show dbs: toont je huide databases                                                                                             
+-use: verwisselen van database.                                                                             
+-drop: verwijderen van een database.                                                                             

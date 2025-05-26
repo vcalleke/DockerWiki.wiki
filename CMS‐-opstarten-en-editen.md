@@ -20,4 +20,5 @@ Ik heb mijn cv als afbeelding geimport om wat werk te besparen.
 
 ![Schermafbeelding 2025-05-26 131650](https://github.com/user-attachments/assets/9bc0456f-d631-41a4-9890-ade5b48f549e)
 
-## bron vermelding ik heb delen van deze info gevonden op wordpress.com
+## bron vermelding 
+Ik heb delen van deze info gevonden op wordpress.com.

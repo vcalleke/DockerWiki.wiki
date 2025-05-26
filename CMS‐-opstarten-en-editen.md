@@ -19,3 +19,5 @@ Ik heb mijn cv als afbeelding geimport om wat werk te besparen.
 (Er staat op mijn cv dat ik na een jaar gestopt ben met deze richting dit heb ik zo staan voor als ik toevallig een super goede job zou tegenkomen maar verder betekent dit niets.)
 
 ![Schermafbeelding 2025-05-26 131650](https://github.com/user-attachments/assets/9bc0456f-d631-41a4-9890-ade5b48f549e)
+
+## bron vermelding ik heb delen van deze info gevonden op wordpress.com

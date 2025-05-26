@@ -6,3 +6,7 @@ de bestanden zijn json achtige bestanden zoals deze:
 "NAME":"Anderlecht"                                                                         
 "CROKY_CUPS_THIS_YEAR":"0"                                                                                         
 }                                                                                   
+## praktische toepassingen
+1. Veranderlijke data bv profielen.
+2. Live applicaties bv chats.
+3. online winkels bv artikkelen

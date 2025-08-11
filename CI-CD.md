@@ -10,7 +10,7 @@
 ## 5. Snelle feedback: je ziet direct of een commit werkt of breekt.
 
 
-# Installatie / Opzet
+# Installatie
 ## stap 1.
  Ga in GitHub naar je repository -> Settings -> Secrets and variables -> Actions.
 
@@ -18,18 +18,18 @@
 
  Zo staan u gevoelige gegevens niet in u code.
 
-
-
-
-# Install
-## stap 1 
-Zet je login in je secrets.
 ![Schermafbeelding 2025-05-27 130559](https://github.com/user-attachments/assets/c9c5e222-aa98-4628-859a-d77390d2ea7a)
-## stap 2
-Zet je yml file in je workflow.
+
+## stap 2.
+Maak ergens in je Repo de map .github/workflows/ .
+
+Plaats daar je .yml file.
+ 
+Hier is een voorbeeld van een .yml file
 
 ![Schermafbeelding 2025-05-27 132921](https://github.com/user-attachments/assets/66e13632-36de-46ad-bb97-e696179282c4)
-## stap 3 
+
+## stap 3. 
 Commit iets en check of hij automatisch build.
 ![image](https://github.com/user-attachments/assets/47d39013-b552-4c89-9241-84e30651f4c9)
 

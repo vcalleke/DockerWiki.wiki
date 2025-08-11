@@ -1,16 +1,28 @@
-## stap1 
-Je hebt docker en docker compose nodig.
-## stap2
-Een workdirection aanmaken
-en de docker compose up doen
+## Stap 1.
+Zorg dat Docker en Docker Compose op je systeem zijn geïnstalleerd. 
+
+Hiermee kun je WordPress lokaal of op een server snel opzetten zonder handmatige installatie.
+
+## Stap 2.
+Maak een nieuwe map aan voor je project en plaats daarin je docker-compose.yml bestand.
+
+Docker download dan automatisch de images en zet de containers op voor WordPress en de database.
+
+
+Start vervolgens WordPress met:
 ![image](https://github.com/user-attachments/assets/9f9354ff-0554-427b-92f8-e42c729fbba8)
-## stap 3
-Wordpress instalation menu.
+## Stap 3.
+Open je browser en ga naar de poort die je hebt ingesteld.
+
+
+Doorloop het WordPress-installatiemenu om de taal, sitenaam, gebruikersnaam en wachtwoord in te stellen.
 
 ![Schermafbeelding 2025-05-26 131048](https://github.com/user-attachments/assets/60117c58-abbd-4733-bbe7-a4ab502adcc3)
 
 ## stap 4 
-Ga naar apearance of weergave.
+Log in op WordPress en ga naar Weergave (appearance in het Engels).
+
+Hier kun je je thema kiezen.
 ![Schermafbeelding 2025-05-26 131418](https://github.com/user-attachments/assets/70e9376f-9e6d-49f5-82eb-5fb487397df9)
 
 ## stap 5

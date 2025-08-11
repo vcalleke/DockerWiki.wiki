@@ -10,6 +10,15 @@
 ## 5. Snelle feedback: je ziet direct of een commit werkt of breekt.
 
 
+# Installatie / Opzet
+## stap 1.
+ Ga in GitHub naar je repository -> Settings -> Secrets and variables -> Actions.
+ Geef daar je login gegevens in (DOCKER_USERNAME en DOCKER_PASSWORD).
+ zo staan u gevoelige gegevens niet in u code
+
+
+
+
 # Install
 ## stap 1 
 Zet je login in je secrets.

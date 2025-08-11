@@ -30,7 +30,7 @@ Hier is een voorbeeld van een .yml file
 ![Schermafbeelding 2025-05-27 132921](https://github.com/user-attachments/assets/66e13632-36de-46ad-bb97-e696179282c4)
 
 ## stap 3. 
-Commit iets en check of hij automatisch build.
-![image](https://github.com/user-attachments/assets/47d39013-b552-4c89-9241-84e30651f4c9)
+Om te testen of het werkt commit je iets en push je dat naar de main branch.
 
-## De Pipeline is opgezet.
+Je kan nu checken in github actions of het gewerkt heeft.
+![image](https://github.com/user-attachments/assets/47d39013-b552-4c89-9241-84e30651f4c9)

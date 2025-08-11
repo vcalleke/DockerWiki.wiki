@@ -1,8 +1,13 @@
-# Voordelen Ci/Cd
-### 1. Doordat er minder handmatig werk is maak je minder fouten.
-### 2. Automatische testen.
-### 3. Snelle deploys.
+# Voordelen van CI/CD
+## 1.  Minder handmatig werk -> minder kans op menselijke fouten.
 
+## 2. Automatische testen zorgen voor hogere codekwaliteit.
+
+## 3.Snelle en consistente deployments.
+
+## 4. Altijd een up-to-date en werkende versie van je applicatie beschikbaar.
+
+## 5. Snelle feedback: je ziet direct of een commit werkt of breekt.
 
 
 # Install

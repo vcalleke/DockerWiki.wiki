@@ -4,15 +4,22 @@
  
  
 ### 1. docker build,
-Docker build maakt een docker image aan van jouw code.
--t de "tag" of naam van de image.
+docker build maakt een Docker image aan op basis van u code en Dockerfile.
+
+De "-t" geeft de image een naam.
+
 ![Schermafbeelding 2025-05-24 134419](https://github.com/user-attachments/assets/fb7cf51a-0285-41e5-9cf4-525b5fe69ca3)
   
  
  
 ### 2. docker run
-Docker run maakt een container aan en voert hetstartcommando uit.
-(Hieronder zie je dat de image runned na de command.)
+Met docker run start je een nieuwe container op basis van een image.
+
+Hierbij wordt het startcommando van de container uitgevoerd.
+
+De optie -d zorgt dat de container op de achtergrond draait.
+
+Bijvoorbeeld de command docker run -d --name voorbeeld-container voorbeeld-image
 ![image](https://github.com/user-attachments/assets/d693f858-34ec-4f5c-9402-8ccefc72ba1a)
  
  

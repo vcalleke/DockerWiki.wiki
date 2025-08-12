@@ -1,12 +1,22 @@
 ### Inleiding tot docker
-Docker is een tool waarmee je een programma kunt verpakken in een digitale container, samen met alles wat het nodig heeft om te draaien: instellingen, bestanden en andere zaken.
+Docker is een tool waarmee je een programma kunt verpakken in een digitale container, samen met alles wat nodig is om het te laten draaien: instellingen, bestanden, bibliotheken en dependencies.
 
-Het voordeel is dat je die container dan eender waar kunt openen: op je eigen laptop, op een server of in de cloud, en dat het daar altijd op dezelfde manier werkt. Je zit dus niet meer met het probleem dat het bij jou wel werkt, maar bij iemand anders niet. Ontwikkelaars gebruiken Docker omdat het testen en installeren van software veel vlotter en minder frustrerend maakt.
+Het grote voordeel is dat je die container overal kunt starten – op je eigen laptop, op een server of in de cloud – en dat het daar altijd op dezelfde manier werkt. Je hebt dus geen last meer van het klassieke probleem “bij mij werkt het wel, maar bij jou niet”.
+Ontwikkelaars gebruiken Docker omdat het bouwen, testen en installeren van software zo sneller, consistenter en minder frustrerend verloopt.
 
+## Historische context en toepassingen
+Docker werd gelanceerd in 2013 als antwoord op de moeilijkheden om software overal op dezelfde manier te laten draaien.
+Vroeger gebruikte men vaak virtuele machines, maar die warentraag en gebruikten veel geheugen.
+Docker bracht een lichtere, snellere oplossing.
 
-### Historische context en huidige toepassingen
-Docker bestaat sinds 2013 en is ontstaan droordat het vroeger lastig was om software overal op dezelfde manier te laten draaien. Mensen gebruikten toen virtuele machines, maar die waren traag. Docker zorgde voor een lichtere, snellere oplossing die minder geheugen gebruikt.
+Tegenwoordig wordt Docker overal ingezet: van kleine ontwikkelteams tot grote multinationals.
+Het wordt gebruikt om:
 
-Vandaag wordt Docker overal gebruikt:kleine teams, grote bedrijven. Ontwikkelaars bouwen, testen en instaleren er hun programmas mee.
+* Apps te bouwen en lokaal te testen.
 
-Kort Samengevat: Docker maakt het makkelijker om software te bouwen en te gebruiken, zonder Zever.
+* Software automatisch te naar servers en de cloud te zetten.
+
+* Grote projecten met meerdere onderdelen eenvoudig te beheren.
+
+Kort samengevat:
+Docker maakt softwareontwikkeling eenvoudiger, sneller en consistenter en zonder onnodig gedoe.
